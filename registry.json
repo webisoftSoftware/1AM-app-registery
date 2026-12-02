@@ -305,6 +305,31 @@
       "category": "tools",
       "networks": ["mainnet"],
       "new": true
+    },
+    {
+      "id": "farmswap",
+      "name": "Farmswap",
+      "description": "Swap, place limit orders, provide liquidity and farm on Midnight, with optional shielded swaps. Test network.",
+      "icon": "https://raw.githubusercontent.com/webisoftSoftware/1AM-app-registery/main/icons/farmswap.svg",
+      "url": "https://preview.farmswap.io",
+      "category": "defi",
+      "networks": ["preview"],
+      "contracts": [
+        {
+          "address": "72ccce6e2137fe3b329587be1c186db4ccf11c1101c7fb3a6c2323886f00268d",
+          "network": "preview",
+          "name": "Farmswap pools",
+          "role": "Application",
+          "description": "Farmswap's pools, swaps and limit orders on Midnight Preview."
+        },
+        {
+          "address": "ab91a542eab3178c1bd8968dcbac73a8541077a965f9a1fd714ffbe675faf717",
+          "network": "preview",
+          "name": "Farmswap farms",
+          "role": "Application",
+          "description": "Farmswap's liquidity farms on Midnight Preview."
+        }
+      ]
     }
   ]
 }
