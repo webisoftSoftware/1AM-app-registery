@@ -305,6 +305,34 @@
       "category": "tools",
       "networks": ["mainnet"],
       "new": true
+    },
+    {
+      "id": "midnight-station",
+      "name": "Midnight Station",
+      "description": "NFT marketplace on Midnight: mint, buy and sell NFTs priced in dollars, paid in USDM, with shielded owners.",
+      "icon": "https://raw.githubusercontent.com/webisoftSoftware/1AM-app-registery/main/icons/midnight-station.svg",
+      "url": "https://midnightstation.io",
+      "category": "nft",
+      "networks": ["mainnet"],
+      "new": true,
+      "contracts": [
+        {
+          "address": "68970fe177419f2dd91da1041778d897825511a370efb6cbb9187b95ceba732a",
+          "network": "mainnet",
+          "name": "Midnight Station Market",
+          "role": "Marketplace",
+          "description": "Midnight Station market contract on Midnight mainnet: listings, sales and mints settled in USDM.",
+          "explorerUrl": "https://explorer.1am.xyz/contract/68970fe177419f2dd91da1041778d897825511a370efb6cbb9187b95ceba732a"
+        },
+        {
+          "address": "b515ac6fd2df6f8a5dd546296073c7d494aea6384cb87e28da2b45dee6fb38bc",
+          "network": "mainnet",
+          "name": "Station 4",
+          "role": "Collection",
+          "description": "Station 4 NFT collection contract on Midnight mainnet: 500 items with shielded owners.",
+          "explorerUrl": "https://explorer.1am.xyz/contract/b515ac6fd2df6f8a5dd546296073c7d494aea6384cb87e28da2b45dee6fb38bc"
+        }
+      ]
     }
   ]
 }
