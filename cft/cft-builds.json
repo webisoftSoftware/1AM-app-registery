@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "builds": [
+    {
+      "variant": "cft-deposit-v2",
+      "adapter": "cft-deposit-v2",
+      "circuits": {
+        "register": {
+          "verifier": "36b7848dc13a159b499b4ffe7cbcc67683d3a8d8f7bd2faf8fbc7c1eba78ff51",
+          "prover": "d25439852408102e5eb9ffe851218fe0f403142359e975767133483c26a94156",
+          "zkir": "ca55dc8fef729b043a8c20122b8d74062e59320f3ff7e3d3cd1fec89574e9841"
+        },
+        "sweep": {
+          "verifier": "b93409c374a8b59588f2a6a5f79b137916a422657466c59a525c5bfe42890891",
+          "prover": "3cdec7d8efa9504d25a3e83b3f67b743a427d1a61cfe1a320feb4802f7a8f27c",
+          "zkir": "c6de0b976bb90f25bfc9aac1cbf37e5bb0fc4e0fdbf03c5a42d852e987d1b458"
+        },
+        "transfer": {
+          "verifier": "3447a43d022a78bce231ccb7285fe32c1b1bba6726a9460ec0e3c01fe0b2e46d",
+          "prover": "b1d267227bbafd2ba937ca09e6c2aca9bfd0c1208b2a90d21bddb303e4681b99",
+          "zkir": "8dbf672b89c56e3307e15f856885b7d8af1d9d3de1564cb12e4bc50d984e5aeb"
+        },
+        "transferWithMessage": {
+          "verifier": "17476bf449e368b30933791b45d3c911043f7af215ee9ff37bb0cc7c0b8b96f2",
+          "prover": "5e001cd7ac22910aa9fbf1c79c3a4996977f79f422048957086bbba47b88d8a9",
+          "zkir": "3352f660c3c00e9016d2753794b7bcb355140e4d90bd4846a5f74081c04f0fb4"
+        },
+        "clearMemos": {
+          "verifier": "78273e93025619d85d02e0c60fa139641030fa278fa39ab628e63efc2226ba08",
+          "prover": "d7893046bae86a47782d4436b318e08b65f10ab02182329dc2cf596165c7889c",
+          "zkir": "8f16018c4146fbc44d919012ca378079fe1c6d5706786438d7ee5865269ae849"
+        }
+      },
+      "archiveSha256": "7025752a3585bb21e031126590995d12f831c6b06c4b718cb82d222964166730",
+      "compiler": "0.36.1"
+    }
+  ]
+}
