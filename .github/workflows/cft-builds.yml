@@ -1,0 +1,12 @@
+name: Validate CFT builds
+on:
+  pull_request:
+    paths: ['cft/**', '.github/workflows/cft-builds.yml']
+  push:
+    paths: ['cft/**', '.github/workflows/cft-builds.yml']
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 cft/cft_schema.py cft/cft-builds.json
