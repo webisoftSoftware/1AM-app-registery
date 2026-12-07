@@ -333,6 +333,31 @@
           "explorerUrl": "https://explorer.1am.xyz/contract/b515ac6fd2df6f8a5dd546296073c7d494aea6384cb87e28da2b45dee6fb38bc"
         }
       ]
+    },
+    {
+      "id": "farmswap",
+      "name": "Farmswap",
+      "description": "Swap, place limit orders, provide liquidity and farm on Midnight, with optional shielded swaps.",
+      "icon": "https://raw.githubusercontent.com/webisoftSoftware/1AM-app-registery/main/icons/farmswap.svg",
+      "url": "https://farmswap.io",
+      "category": "defi",
+      "networks": ["mainnet"],
+      "contracts": [
+        {
+          "address": "8817b9905883e802334f14cb61ae6e0ecfe90834a7f7db5504c86fa6047382d2",
+          "network": "mainnet",
+          "name": "Farmswap pools",
+          "role": "Application",
+          "description": "Farmswap's pools, swaps and limit orders on Midnight mainnet."
+        },
+        {
+          "address": "45b4663040def01f62b3ce218bf99bee4f86d5cf2edf05dd1823aa187f3ec21e",
+          "network": "mainnet",
+          "name": "Farmswap farms",
+          "role": "Application",
+          "description": "Farmswap's liquidity farms on Midnight mainnet."
+        }
+      ]
     }
   ]
 }
