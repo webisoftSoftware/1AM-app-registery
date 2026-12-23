@@ -333,6 +333,25 @@
           "explorerUrl": "https://explorer.1am.xyz/contract/b515ac6fd2df6f8a5dd546296073c7d494aea6384cb87e28da2b45dee6fb38bc"
         }
       ]
+    },
+    {
+      "id": "the-hall",
+      "name": "The Hall",
+      "description": "A night-time inn of bluffing games. Play free chips, or test NIGHT on Preprod, the step before mainnet.",
+      "icon": "https://raw.githubusercontent.com/webisoftSoftware/1AM-app-registery/main/icons/the-hall.png",
+      "url": "https://halfhand.app/hall",
+      "category": "gaming",
+      "networks": ["preprod"],
+      "new": true,
+      "contracts": [
+        {
+          "address": "3ac0427139f8008df29a7aec1476e7efaca05c69f8dd1a3968edd6cdbe5cd6e4",
+          "network": "preprod",
+          "name": "The Hall's cage",
+          "role": "Application",
+          "description": "Holds the test NIGHT players bring to the Hall's tables on Midnight Preprod."
+        }
+      ]
     }
   ]
 }
